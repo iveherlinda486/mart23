@@ -33,4 +33,141 @@
       background-color: white;
       padding: 25px 30px;
       border-radius: 15px;
-      box-shadow: 0 4
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    p {
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    h2 {
+      color: #ff4081;
+      margin-top: 25px;
+      border-bottom: 2px solid #ff80aa;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    form {
+      margin-top: 15px;
+    }
+
+    label {
+      font-weight: bold;
+      color: #555;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ffcce0;
+      border-radius: 8px;
+      margin-top: 5px;
+      font-size: 15px;
+      resize: vertical;
+      background-color: #fff9fb;
+      transition: 0.3s;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    textarea:focus {
+      border-color: #ff66a3;
+      outline: none;
+      box-shadow: 0 0 5px rgba(255, 102, 163, 0.4);
+    }
+
+    textarea {
+      height: 100px;
+    }
+
+    input[type="submit"] {
+      background-color: #ff66a3;
+      color: white;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+      margin-top: 10px;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #ff3385;
+      transform: scale(1.05);
+    }
+
+    nav {
+      background-color: #ff80aa;
+      text-align: center;
+      padding: 15px 0;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffe6ef;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Hubungi Kami 💌</h1>
+  </header>
+
+  <main>
+    <p><strong>Alamat:</strong> Jl. Janji Kita No. 27, RT 2 RW 3, Kelurahan Tak Sempat Bersama</p>
+    <p><strong>Telepon:</strong> 0832-4496-7380</p>
+    <p><strong>Email:</strong> lindamart@gmail.com</p>
+
+    <h2>Form Pemesanan / Kritik & Saran</h2>
+    <form>
+      <label for="nama">Nama:</label>
+      <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda"><br><br>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Masukkan email Anda"><br><br>
+
+      <label for="pesan">Pesan:</label>
+      <textarea id="pesan" name="pesan" placeholder="Tulis pesan Anda di sini..."></textarea><br><br>
+
+      <input type="submit" value="Kirim">
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2025 Linda Mart | Dibuat dengan 💕 dan semangat pelayanan terbaik</p>
+  </footer>
+
+  <nav>
+    <a href="index.html">Beranda</a> |
+    <a href="tentang.html">Tentang Kami</a> |
+    <a href="produk.html">Produk</a> |
+    <a href="kontak.html">Kontak</a>
+  </nav>
+
+</body>
+</html>
